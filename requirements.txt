@@ -1,0 +1,5 @@
+f5-tts-mlx>=0.2.6
+vocos-mlx>=0.0.7
+mlx>=0.18
+numpy
+soundfile

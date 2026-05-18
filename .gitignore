@@ -1,0 +1,25 @@
+# python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+
+# audio outputs / model caches
+models/
+checkpoints/
+*.ckpt
+*.safetensors
+*.pt
+huggingface/
+
+# editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# nothing else under ref_audio/ besides the default ref clip
+ref_audio/*
+!ref_audio/EP28_default_ref.wav
